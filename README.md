@@ -12,7 +12,7 @@ Let's say Mohan is a LinkedIn influencer and he needs help in writing his future
 1. Stage 2: Now use topic, language and length to generate a new post. Some of the past posts related to that specific topic, language and length will be used for few shot learning to guide the LLM about the writing style etc.
 
 ## Set-up
-1. To get started we first need to get an API_KEY from here: https://console.groq.com/keys. Inside `.env` update the value of `GROQ_API_KEY` with the API_KEY you created. 
+1. To get started we first need to get an API_KEY from here: https://console.groq.com/keys. Create a `.env` file containing `GROQ_API_KEY=your_key`. It is git-ignored, so the key never gets committed. 
 2. To get started, first install the dependencies using:
     ```commandline
      pip install -r requirements.txt
